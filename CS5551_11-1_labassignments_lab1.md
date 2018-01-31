@@ -1,14 +1,14 @@
-Name: Sneha Mishra
-Class ID: 21
-Email: smccr@mail.umkc.edu
-Professor: YugYung Lee
-MyGitHub
+Name: Sneha Mishra  
+Class ID: 21  
+Email: smccr@mail.umkc.edu  
+Professor: YugYung Lee  
+[MyGitHub](https://github.com/SnehaMishra28/CS5551_SnehaMishra_labassignments/wiki/CS5551_11-1_labassignments_lab1/_edit) 
 
-Technical Partner: Cameron L'Ecuyer
-Class ID: 17
-Email: cjlth5@mail.umkc.edu
-Professor: YugYung Lee
-GitHub
+Technical Partner: Cameron L'Ecuyer  
+Class ID: 17  
+Email: cjlth5@mail.umkc.edu  
+Professor: YugYung Lee  
+[GitHub](https://github.com/camlecuyer/CS5551_11-1_LabAssignments/wiki/Lab-1)  
 
 # Objective
 Explore some of the tools and apps used in Advance Software Engineering course.
