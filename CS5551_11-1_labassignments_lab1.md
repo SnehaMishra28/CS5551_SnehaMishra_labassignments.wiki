@@ -49,7 +49,11 @@ Directories created for GitHub (source & documents) [Link to Lab1 folder on GitH
 ![](https://github.com/SnehaMishra28/CS5551_SnehaMishra_labassignments/blob/master/Lab1/Documents/lab1Folder.png)
 
 ## ZenHub
+Boards on Issues
+![](https://github.com/SnehaMishra28/CS5551_SnehaMishra_labassignments/blob/master/Lab1/Documents/ZenHubBoardCreated.png)
 
+Issues closed
+![](https://github.com/SnehaMishra28/CS5551_SnehaMishra_labassignments/blob/master/Lab1/Documents/ZehHubIssuesClosed.png)
 
 ## Creately
 UML class diagram for Banking ATM
