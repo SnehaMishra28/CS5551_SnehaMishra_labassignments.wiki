@@ -2,7 +2,7 @@ Name: Sneha Mishra
 Class ID: 21  
 Email: smccr@mail.umkc.edu  
 Professor: YugYung Lee  
-[MyGitHub](https://github.com/SnehaMishra28/CS5551_SnehaMishra_labassignments/wiki/CS5551_11-1_labassignments_lab1/_edit) 
+[MyGitHub](https://github.com/SnehaMishra28/CS5551_SnehaMishra_labassignments/wiki/CS5551_11-1_labassignments_lab1) 
 
 Technical Partner: Cameron L'Ecuyer  
 Class ID: 17  
