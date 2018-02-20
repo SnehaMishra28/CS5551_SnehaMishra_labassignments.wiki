@@ -10,12 +10,14 @@ Email: cjlth5@mail.umkc.edu
 Professor: YugYung Lee  
 [GitHub](https://github.com/camlecuyer/CS5551_ICP_LEcuyer/wiki/ICP_Tutorial_3) 
 
-# Objective
+# Objective  
+Create a Web application having : Login and Register Page, Home Page, About and Contact Page. 
 
 # Features
-1.   
-1.   
-1.   
+1. Home Page: This page is a Mashup page 
+1. OAuth Login & Registration: Create Login to the application using Social login 
+1. About Page: Describes about our project idea  
+1. Contact Page: Displays our teams details and their contact information
 
 # Steps
 ## Step 1
