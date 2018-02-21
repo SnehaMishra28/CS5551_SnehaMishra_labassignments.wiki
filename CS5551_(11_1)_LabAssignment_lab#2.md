@@ -46,3 +46,5 @@ Create a Web application having : Login and Register Page, Home Page, About and 
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab2/Documents/output5.png)  
 
 # References 
+1. https://developers.google.com/identity/sign-in/android/start
+1. https://www.youtube.com/watch?v=2PIaGpJMCNs
