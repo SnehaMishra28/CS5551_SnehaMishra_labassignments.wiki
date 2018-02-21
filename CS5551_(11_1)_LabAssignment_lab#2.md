@@ -20,17 +20,29 @@ Create a Web application having : Login and Register Page, Home Page, About and 
 1. Contact Page: Displays our teams details and their contact information
 
 # Steps
-## Step 1
+## Step 1 : Get OAuth access from Google & Getting SHA-1 fingerprint  
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab2/Documents/configuringSignIn.png)
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab2/Documents/gettingGoogleAPIs.png)
+ ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab2/Documents/SHA1_FromTerminal.png)
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab2/Documents/creatingSHA1.png)
 
-## Step 2
+## Step 2: Generating the credentials & Adding Google-Services.Json to the project
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab2/Documents/signInCredentials.png)
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab2/Documents/addingGoogleServices.png)
 
-## Step 3
+## Step 3: Creating Login Page
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab2/Documents/LoginPageCode.png)
 
 # Results  
-### Output 1  
+### Output 1: Logging- In
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab2/Documents/output1.png)  
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab2/Documents/output2.png)
 
-### Output 2  
+### Output 2: Logged-In  
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab2/Documents/output3.png)
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab2/Documents/output4.png)
 
-### Output 3  
+### Output 3: In case of re-login (Remembers the user Email)
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab2/Documents/output5.png)  
 
 # References 
