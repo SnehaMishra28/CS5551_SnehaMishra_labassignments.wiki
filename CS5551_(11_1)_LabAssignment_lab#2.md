@@ -43,7 +43,19 @@ Create a Web application having : Login and Register Page, Home Page, About and 
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab2/Documents/output4.png)
 
 ### Output 3: In case of re-login (Remembers the user Email)
-![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab2/Documents/output5.png)  
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab2/Documents/output5.png) 
+
+### Login Page  
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab2/Documents/loginPage.png) 
+
+### Home Page
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab2/Documents/homePage.png)
+
+### About Page
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab2/Documents/aboutPage.png)
+
+### Contact Us Page
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab2/Documents/contactPage.png)
 
 # References 
 1. https://developers.google.com/identity/sign-in/android/start
