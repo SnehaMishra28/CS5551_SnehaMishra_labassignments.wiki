@@ -8,21 +8,30 @@ Technical Partner: Cameron L'Ecuyer
 Class ID: 17  
 Email: cjlth5@mail.umkc.edu  
 Professor: YugYung Lee  
-[GitHub](https://github.com/camlecuyer/CS5551_ICP_LEcuyer/wiki/ICP_Tutorial_3) 
+[GitHub](https://github.com/camlecuyer/CS5551_11-1_LabAssignments/wiki/Lab-4) 
 
-# Objective
+# Objective  
+Create an ionic application using Ionic Framework.
 
 # Features
-1.   
-1.   
-1.   
+1. Application has login and registration page. 
+1. A Home Page with a Mashup of Two Web Services.
+1. Cordova plugin related to our project.
+1. Unit test cases related to our application.
+1. YSlow to analyze the performance of all our pages.
 
 # Steps
-## Step 1
+## Step 1: Create an Ionic application
 
-## Step 2
+## Step 2: Create a login page and register page
 
-## Step 3
+## Step 3: Create a Home page 
+
+## Step 4: Make the Home page a Mashup of 2 Web Services
+
+## Step 5: Add an Ionic plugin
+
+## Step 6: Run YSlow on all the pages
 
 # Results  
 ### Output 1  
