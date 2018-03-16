@@ -11,7 +11,7 @@ Professor: YugYung Lee
 [GitHub](https://github.com/camlecuyer/CS5551_11-1_LabAssignments/wiki/Lab-4) 
 
 # Objective  
-Create an ionic application using Ionic Framework.
+Create an ionic application using Ionic Framework, with a login and register page, that makes use of two web services and an Ionic plugin. 
 
 # Features
 1. Application has login and registration page. 
