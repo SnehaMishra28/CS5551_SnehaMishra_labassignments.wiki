@@ -20,18 +20,28 @@ Create a client-server application using MEAN stack, which has Login and Registr
 1.   Use of useful node module related to our project.  
 
 # Steps
-## Step 1
+## Step 1: Setup Node/Express Server.  
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab5/Documents/1.png) 
 
-## Step 2
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab5/Documents/2.png) 
 
-## Step 3
+## Step 2: Setup MongoDB/Mongoose for database.  
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab5/Documents/3.png) 
+
+
+## Step 3: Build out front-end with AngularJS.  
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab5/Documents/4.png)  
+
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab5/Documents/5.png)  
+
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab5/Documents/6.png)  
+
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab5/Documents/7.png)
+
 
 # Results  
-### Output 1  
-
-### Output 2  
-
-### Output 3  
+### Output 1:
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab5/Documents/8.png)  
 
 # References 
 http://jasonwatmore.com/post/2015/12/09/mean-stack-user-registration-and-login-example-tutorial
