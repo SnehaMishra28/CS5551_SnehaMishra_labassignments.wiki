@@ -21,21 +21,28 @@ Create a client-server application using MEAN stack, which has Login and Registr
 
 # Steps
 ## Step 1: Setup Node/Express Server.  
+### In package.json file has all of the dependencies.
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab5/Documents/1.png) 
 
+### server.js file will start express server, setup routes and export the server.
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab5/Documents/2.png) 
 
 ## Step 2: Setup MongoDB/Mongoose for database.  
+Listen on port and console log a message to ensure you can see in the terminal when your server is up.
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab5/Documents/3.png) 
 
 
-## Step 3: Build out front-end with AngularJS.  
+## Step 3: Build out front-end with AngularJS. 
+app.js file is the main rendering module which will have dependencies on other view modules. 
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab5/Documents/4.png)  
 
+signin.html
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab5/Documents/5.png)  
 
+signup.html
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab5/Documents/6.png)  
 
+auth.js
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab5/Documents/7.png)
 
 
@@ -44,4 +51,5 @@ Create a client-server application using MEAN stack, which has Login and Registr
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/LabAssignments/Lab5/Documents/8.png)  
 
 # References 
-http://jasonwatmore.com/post/2015/12/09/mean-stack-user-registration-and-login-example-tutorial
+1. http://jasonwatmore.com/post/2015/12/09/mean-stack-user-registration-and-login-example-tutorial
+1. https://medium.com/@alibhatti99/how-to-make-a-front-end-application-using-the-mean-stack-535e1622860c
