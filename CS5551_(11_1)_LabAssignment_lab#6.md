@@ -25,8 +25,9 @@ Professor: YugYung Lee
 1.   The shopping activity allows user to search for a particular product.
 1.   The user can use AR (Augmented Reality) to see the selected product in different colors or 3-D view.   
 
-Source code is available [here](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/tree/master/Project/Increment3/Source/SmartShopping_ShopAnalysisCrashes)
-YouTube Video for the working App is [here](https://www.youtube.com/watch?v=cuIv47Eokms)
+* Source code is available [here](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/tree/master/Project/Increment3/Source/SmartShopping_ShopAnalysisCrashes)  
+
+* YouTube Video for the working App is [here](https://www.youtube.com/watch?v=cuIv47Eokms)
 
 # Steps
 ## Step 1: Login/ Register User
