@@ -78,3 +78,8 @@ Professor: YugYung Lee
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/Project/Increment3/Documents/OutputFirebaseUserList.png)  
 
 # References 
+1. https://cloud.google.com/vision/docs/
+1. https://stackoverflow.com/questions/35476182/updating-google-play-services-in-emulator
+1. https://stackoverflow.com/questions/45500934/error-fix-the-version-conflict-google-services-plugin
+1. https://groups.google.com/forum/#!topic/Android-ndk/vfMfld5FY7A
+1. https://developer.android.com/studio/build/gradle-plugin-3-0-0-migration.html?utm_source=android-studio#annotationProcessor_config
