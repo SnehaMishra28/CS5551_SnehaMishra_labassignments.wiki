@@ -8,7 +8,7 @@ Technical Partner: Cameron L'Ecuyer
 Class ID: 17  
 Email: cjlth5@mail.umkc.edu  
 Professor: YugYung Lee  
-[GitHub](https://github.com/camlecuyer/CS5551_ICP_LEcuyer/wiki/ICP_Tutorial_3) 
+[GitHub](https://github.com/camlecuyer/CS5551_11-1_LabAssignments/wiki/Lab-6) 
 
 # Objective: Deploy our course project on public cloud platforms like Heroku.  
 * Our project is called Smart Shopping, and is basically an android project. Thus deployment is not possible. 
