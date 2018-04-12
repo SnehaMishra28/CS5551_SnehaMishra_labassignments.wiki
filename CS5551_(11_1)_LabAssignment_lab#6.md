@@ -27,16 +27,51 @@ Professor: YugYung Lee
 
 # Steps
 ## Step 1: Login/ Register User
+### We use Firebase for creating Users as well authenticating existing users.  
+### Code for log-in Users is:  
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/Project/Increment3/Documents/Login1.png)
+
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/Project/Increment3/Documents/Login2.png)
+
+### Code for registering Users is:  
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/Project/Increment3/Documents/Register1.png)
+
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/Project/Increment3/Documents/Register2.png)
 
 ## Step 2: Image selection for analysis
+### Code for selecting image is:  
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/Project/Increment3/Documents/Image1.png) 
+
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/Project/Increment3/Documents/Image2.png) 
 
 ## Step 3: Image analysis
+### We use Google Vision for the image analysis. Google Vision provides list of types of annotation to perform on the image, we will focus mainly on the label detection (related to the image properties). 
+### Code for image analysis is:  
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/Project/Increment3/Documents/Image3.png) 
+
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/Project/Increment3/Documents/Image4.png) 
 
 # Results  
-### Output 1  
+### Output 1: Login Page 
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/Project/Increment3/Documents/OutputLogin.png) 
 
-### Output 2  
+### Output 2: Twitter Login Page 
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/Project/Increment3/Documents/OutputTwitterLogin.png) 
 
-### Output 3  
+### Output 3: Register Page  
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/Project/Increment3/Documents/OutputRegister.png)
+
+### Output 4: Image Analysis Home Page 
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/Project/Increment3/Documents/OutputImagePage.png) 
+
+### Output 5: Image Analysis Result 
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/Project/Increment3/Documents/OutputImageAnalysis.png)
+ 
+
+### Output 6: Firebase Sign-in Method 
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/Project/Increment3/Documents/OutputFirebaseSigninMethod.png) 
+
+### Output 7: Firebase Updated User List
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/Project/Increment3/Documents/OutputFirebaseUserList.png)  
 
 # References 
