@@ -26,11 +26,11 @@ Professor: YugYung Lee
 1.   The user can use AR (Augmented Reality) to see the selected product in different colors or 3-D view.   
 
 # Steps
-## Step 1
+## Step 1: Login/ Register User
 
-## Step 2
+## Step 2: Image selection for analysis
 
-## Step 3
+## Step 3: Image analysis
 
 # Results  
 ### Output 1  
