@@ -1,1 +1,1 @@
-Welcome to the CS5551_SnehaMishra_labassignments wiki!
+This is for all the Lab Assignment work in the course Advanced Software Engineering (CS 5551).
